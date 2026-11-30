@@ -1,7 +1,6 @@
 # Default rules for all web crawlers
 User-agent: *
 Allow: /
-Disallow: /*?*
 Disallow: /api/
 
 # Explicit permissions for major AI and search crawlers
