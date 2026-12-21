@@ -19,6 +19,8 @@
     { "source": "/title-checker", "destination": "/tools/title-checker", "permanent": true },
     { "source": "/screenplay-calculator", "destination": "/tools/screenplay-calculator", "permanent": true },
     { "source": "/speech-trainer", "destination": "/tools/speech-trainer", "permanent": true },
-    { "source": "/timestamp-maker", "destination": "/tools/timestamp-maker", "permanent": true }
+    { "source": "/timestamp-maker", "destination": "/tools/timestamp-maker", "permanent": true },
+    { "source": "/glossary", "destination": "/writers-room", "permanent": true },
+    { "source": "/glossary.html", "destination": "/writers-room", "permanent": true }
   ]
 }
